@@ -51,4 +51,4 @@ Tables in the wiki:
 |Pink Floyd|make's no sense|that's ok|
 |We will figure out|just keep going|I'm learning|
 
-`![alt](url)`
+![image](https://github.com/Lkrogh/Writing-samples/blob/beb26c69e1f2a77ade2a0eae4dfcd4c78cf89437/20250101_165339.jpg)
