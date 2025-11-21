@@ -50,3 +50,5 @@ Tables in the wiki:
 ---|---|---
 |Pink Floyd|make's no sense|that's ok|
 |We will figure out|just keep going|I'm learning|
+
+`![alt](url)`
