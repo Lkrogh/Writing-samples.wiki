@@ -18,6 +18,9 @@ Find out where things are in the world. Do you need to find a specific shop, the
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_165051_Maps.jpg)
 
+![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_170347_Maps.jpg)
+
+
 |**Use**|**Description**|
 ---|---|
 |Locating an adress|make's no sense|
