@@ -16,6 +16,8 @@ Google Maps enjoys immense popularity among its users because of it being extrem
 **Locations:**
 Find out where things are in the world. Do you need to find a specific shop, the cinema, your friends house or the restaurant where everyone are waiting for you? Just put the address in the "search here" address field and you will get the location on a map. I you don't have the address but maybe just the name of the restaurant, you can just search for that name. 
 
+![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_165051_Maps.jpg)
+
 |**Use**|**Description**|
 ---|---|
 |Locating an adress|make's no sense|
