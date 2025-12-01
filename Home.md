@@ -1,6 +1,6 @@
 # Fuck me sideways 
 1. [How to fuck?](#this-could-be-be-whatever-thing)
-2. [How no to fuck](#How-no-to-fuck)
+2. [How not to fuck](#How-no-to-fuck)
 
 Here is my text.
 
@@ -48,7 +48,7 @@ Tables in the wiki:
 |fat|ugly|boring|
 ---|---|---
 
-|**with**|**without**|**that's for life is all about**|
+|**with**|**without**|**that's what life is all about**|
 ---|---|---
 |Pink Floyd|make's no sense|that's ok|
 |We will figure out|just keep going|I'm learning|
