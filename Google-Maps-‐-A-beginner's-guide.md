@@ -18,7 +18,6 @@ Find out where things are in the world. Do you need to find a specific shop, the
 If you don't need to find a specific place but would like to see what is available of either restaurants, supermarkerts, pharmacies etc. in a specific area, you can do a search for "restaurants". 
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251202_112107_Maps.jpg)
-
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_170347_Maps.jpg)
 
 |**Use**|**Description**|
