@@ -1,4 +1,3 @@
-# Google Maps - A beginner's guide
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/images.png)
 
 ### What is Google Maps?
@@ -11,10 +10,12 @@ Google Maps is a very popular maps- and navigation app that helps you navigate i
 4. Once installed you can open the app by tabbing the icon as seen on the top of this page. You can find it with the apps on your phone.
 
 ### Popular uses for Google Maps
-Google Maps enjoys immense popularity among its users because of it being extremely easy to use and a practical tool in everyday life. Some of it's more common uses are:
+Google Maps is a very popular app because of it being very easy to use and serving as a practical tool in everyday life. It's an ideal app for a smartphone with its tactile screen. With simple gestures you can zoom in and out, rotate the map and move the map around. With a bit of practise you will quickly learn how to navigate in the environment while at the same you can see where you are located on the map. Google Maps has a wide array of uses. Here we will introduce the common and popular ones:
 
 **Locations:**
 Find out where things are in the world. Do you need to find a specific shop, the cinema, your friends house or the restaurant where everyone are waiting for you? Just put the address in the "search here" address field and you will get the location on a map. I you don't have the address but maybe just the name of the restaurant, you can just search for that name. 
+
+If you don't need to find a specific place but would like to see what is available of either restaurants, supermarkerts, pharmacies etc. in a specific area, you can do a search for "restaurants". 
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_165051_Maps.jpg)
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251201_170347_Maps.jpg)
