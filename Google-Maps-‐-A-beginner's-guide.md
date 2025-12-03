@@ -34,6 +34,7 @@ How to get around: Maps has a built-in navigation service that allows you to fin
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251203_133459_Maps.jpg)
 
+
 Maps will suggest the best route for you, depending on your preferences - normally it suggests the fastest route, but if you go by car other factors such as more fuel-efficiency, tolls or not and traffic conditions. You can see the distance and the expected time of arrival on the different route, and so choose what suits you best. 
  
 You have many more options such as "adding stops", choosing alternative routes and choosing a different time of departure. 
