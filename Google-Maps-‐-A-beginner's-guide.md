@@ -25,12 +25,14 @@ If you don't need to find a specific place but would like to see what is availab
 **Navigation:**
 How to get around: Maps has a built-in navigation service that allows you to find your way between two (or more) locations in the world. The easiest way to start navigation is to do it directly from the menu for the place you want to go to.
 1. Push the navigation symbol.
+
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251203_133015_Maps.jpg)
 
 2. Choose your starting point (by default your current location).
 3. Choose your means of transportation ie. car, public, walking, biking or taxi.
 4. Push "start"
 
+![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251203_133459_Maps.jpg)
 
 Maps will suggest the best route for you, depending on your preferences - normally it suggests the fastest route, but if you go by car other factors such as more fuel-efficiency, tolls or not and traffic conditions. You can see the distance and the expected time of arrival on the different route, and so choose what suits you best. 
  
