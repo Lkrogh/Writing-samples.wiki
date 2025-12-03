@@ -24,7 +24,7 @@ If you don't need to find a specific place but would like to see what is availab
 
 **Navigation:**
 How to get around: Maps has a built-in navigation service that allows you to find your way between two (or more) locations in the world. The easiest way to start navigation is to do it directly from the menu for the place you want to go to.
-1. Push the navigation symbol.
+1. Push the navigation symbol "directions".
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251203_133015_Maps.jpg)
 
