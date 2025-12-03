@@ -16,8 +16,9 @@ Google Maps is a very popular app because of it being very easy to use and servi
 Find out where things are in the world. Do you need to find a specific shop, the cinema, your friends house or the restaurant where everyone are waiting for you? Just put the address in the "search here" address field and you will get the location on a map. I you don't have the address but maybe just the name of the restaurant, you can just search for that name. 
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251202_112107_Maps.jpg)
+![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251202_120245_Maps.jpg)
 
-If you don't need to find a specific place but would like to see what is available of either restaurants, supermarkerts, pharmacies etc. in a specific area, you can do a search for "restaurants". 
+If you don't need to find a specific place but would like to see what is available of either restaurants, supermarkerts, pharmacies etc. in a specific area, you can do a search for "restaurants". You will get a selection of the available restaurants in the selected area and by changing the area or zooming in or out, you will get a different selection. Most restaurants are also represented by a number of stars. This is the rating they have received from visiting customers and helps you get an idea of its quality. 
 
 ![image](https://github.com/Lkrogh/Writing-samples/blob/main/Screenshot_20251203_105436_Maps.jpg)
 
